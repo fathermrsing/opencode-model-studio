@@ -1,0 +1,35 @@
+{
+  "name": "opencode-model-studio",
+  "version": "1.0.0",
+  "description": "OpenCode V2 Desktop GUI plugin for visually managing opencode.jsonc models, providers, secrets, and backups",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fathermrsing/opencode-model-studio.git"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.4",
+    "jsonc-parser": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "solid-js": "^1.9.5",
+    "typescript": "^5.8.2",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
